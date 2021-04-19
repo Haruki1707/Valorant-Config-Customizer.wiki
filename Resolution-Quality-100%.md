@@ -1,1 +1,1 @@
-![](https://i.ibb.co/MZPMBs2/Valorant-Resolution-Quality-100-1080p.png)
+![](https://i.ibb.co/sbsyW2m/Valorant-Resolution-Quality-100-1080p.png)
