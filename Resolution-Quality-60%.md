@@ -1,2 +1,0 @@
-[Click here to see fully image](https://i.ibb.co/NNPwmwL/Valorant-Resolution-Quality-60-1080p.png)
-![](https://i.ibb.co/NNPwmwL/Valorant-Resolution-Quality-60-1080p.png)
