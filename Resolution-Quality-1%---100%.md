@@ -1,5 +1,3 @@
-Welcome to the Valorant-Config-Customizer wiki!
-
 ## Resolution Quality 100% [(click here for fully image)](https://i.ibb.co/PgFtbzg/Valorant-Resolution-Quality-100.png)
 ![](https://i.ibb.co/PgFtbzg/Valorant-Resolution-Quality-100.png)
 
